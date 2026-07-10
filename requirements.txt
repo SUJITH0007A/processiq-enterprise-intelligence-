@@ -1,0 +1,14 @@
+# ==============================
+# ProcessIQ — Python Dependencies
+# ==============================
+
+# Database
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.36
+
+# Data Processing
+pandas==2.0.3
+numpy==1.24.4
+
+# Environment Management
+python-dotenv==1.0.1
